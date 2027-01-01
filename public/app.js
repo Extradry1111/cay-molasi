@@ -206,8 +206,7 @@ function settings() {
   app.innerHTML = `<h1>Настройки</h1><div class="stack" style="margin-top:16px">${installCard()}
   <section class="card stack"><h2>Напоминания</h2>
   ${need ? '<p class="soft">Заработает, когда откроешь приложение с иконки на экране.</p>' : !canPush() ? '<p class="soft">Этот браузер не умеет присылать уведомления. На Android открой страницу в Chrome.</p>' : `
-  <p class="soft">Три раза в день. Как только сделаешь урок, остальные за сегодня не придут.</p>
-  ${["Утром", "Днём", "Вечером"].map((n, i) => `<label class="tm"><span>${n}</span><input class="field" type="time" data-tm="${i}" value="${S.times[i]}" required></label>`).join("")}
+  <p><b>В 8:00, 12:30 и 19:30</b> по турецкому времени.</p><p class="soft">Как только сделаешь урок, остальные за сегодня не придут.</p>
   <button class="btn ${S.push ? "alt" : ""}" id="pb">${S.push ? "Выключить напоминания" : "Включить напоминания"}</button>`}
   <p role="status" id="pm">${S.push ? "Включены. Могут прийти на 5-15 минут позже." : ""}</p></section>
   <section class="card stack"><h2>Сохранить занятия</h2><p class="soft">Всё хранится в этом телефоне. Перед сменой телефона сделай копию.</p>
@@ -215,8 +214,6 @@ function settings() {
   app.onclick = null; bindInstall();
   const msg = (t) => { $("#pm").textContent = t; };
   if ($("#pb")) {
-    const upd = () => sync().then(() => S.push && msg("Сохранила.")).catch((e) => msg(pushErr(e)));
-    document.querySelectorAll("[data-tm]").forEach((x) => { x.onchange = () => { if (x.value) { S.times[x.dataset.tm] = x.value; save(); upd(); } }; });
     $("#pb").onclick = async (e) => {
       e.target.disabled = true; msg("Минутку");
       try {

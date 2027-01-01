@@ -1,5 +1,5 @@
 /* Работа без интернета и напоминания. */
-const V = "cay-1";
+const V = "cay-2";
 const SHELL = ["/", "/style.css", "/app.js", "/content.js", "/manifest.webmanifest", "/icon-192.png",
   "/f/onest-cyrillic-wght-normal.woff2", "/f/onest-latin-wght-normal.woff2", "/f/onest-latin-ext-wght-normal.woff2"];
 self.addEventListener("install", (e) => e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())));
