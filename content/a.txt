@@ -1,0 +1,219 @@
+# Lafın altındaki | Между строк
+W ima etmek | намекать | Açıkça söylemedi ama ayrılacağını [ima etti]. | Прямо не сказал, но намекнул, что уйдёт.
+W geçiştirmek | отделаться общими словами, замять | Ne zaman sorsam konuyu [geçiştiriyor]. | Когда бы я ни спросила, он уходит от ответа.
+W üstü kapalı | завуалированный, непрямой | Bana [üstü kapalı] bir tehdit savurdu. | Он бросил мне завуалированную угрозу.
+W kinaye | колкость, скрытая насмешка | Sesindeki [kinayeyi] fark etmemek imkânsızdı. | Колкость в её голосе было невозможно не заметить.
+W yanlış anlaşılmak | быть неверно понятым | Sözlerim [yanlış anlaşılmasın], kimseyi suçlamıyorum. | Не поймите меня неправильно, я никого не обвиняю.
+W alınmak | принять на свой счёт, обидеться | Genel konuştum, niye üstüne [alındın]? | Я говорила вообще, почему ты приняла на свой счёт?
+D lafı ağzında gevelemek | жевать слово во рту | мямлить, не решаться сказать прямо | [Lafı ağzında geveleme], ne diyeceksen de! | Не мямли, говори что хотел!
+G Kızgın değilmiş ___ yapıyor ama belli. | gibi | kadar | diye | -mış gibi yapmak: «делать вид, что».
+G Ne demek ___ anlamadım sanma. | istediğini | istediğine | istemeni | Anlamak требует винительного: istediğini. Anlamadım sanma значит «не думай, что я не поняла».
+G Gelmek istemediğini açıkça söylese ya, ___ bahane uyduruyor. | habire | hâlbuki | nitekim | Habire: разговорное «без конца, то и дело». Hâlbuki «между тем», nitekim «и действительно».
+P Bir ara mutlaka görüşelim. | Kesin bir plan yok, nezaketen söyledi | Yarın buluşmak istiyor | Görüşmek için ısrar ediyor | Bir ara без даты часто просто вежливое прощание.
+S İş çıkışı | После работы
+A Müdür bugün bana 'Sen zaten her şeyi biliyorsun' dedi. | Начальник сегодня сказал мне: «Ты же и так всё знаешь».
+B İltifat mı etmiş, laf mı sokmuş? | Это комплимент или шпилька?
+A Ses tonuna bakılırsa ikincisi. Toplantıda sözünü kesmiştim de. | Судя по тону, второе. Я же его на совещании перебила.
+B Takma kafana. Yüzüne söyleyemediğini öyle çıkarıyor işte. | Не бери в голову. Не может сказать в лицо, вот и выплёскивает так.
+A İyi de yarın nasıl davranacağımı bilemiyorum. | Хорошо, но я не знаю, как мне завтра себя вести.
+B Hiçbir şey olmamış gibi. En çok ona bozulurlar. | Как ни в чём не бывало. Это их злит больше всего.
+Q Müdür neden laf sokmuş olabilir? | Toplantıda sözü kesildiği için | İşler geciktiği için | Kadın izin istediği için
+Q Arkadaşı ne öneriyor? | Belli etmemeyi | Özür dilemeyi | Yüzleşmeyi
+
+# İşte pazarlık | Договориться на работе
+W taviz vermek | идти на уступки | Fiyatta [taviz vermeye] yanaşmıyorlar. | По цене они не готовы уступать.
+W mutabık kalmak | прийти к согласию | Teslim tarihi konusunda [mutabık kaldık]. | По дате поставки мы пришли к согласию.
+W öne sürmek | выдвинуть (довод, условие) | Karşı taraf yeni bir şart [öne sürdü]. | Другая сторона выдвинула новое условие.
+W makul | разумный, приемлемый | İki taraf için de [makul] bir çözüm bulduk. | Мы нашли разумное решение для обеих сторон.
+W caymak | отказаться от обещанного, пойти на попятную | Son anda anlaşmadan [caydılar]. | В последний момент они отказались от сделки.
+W telafi etmek | возместить, наверстать | Kaybettiğimiz zamanı hafta sonu [telafi ederiz]. | Потерянное время наверстаем в выходные.
+D ağzından girip burnundan çıkmak | войти через рот и выйти через нос | уговорить всеми правдами и неправдами | [Ağzından girip burnundan çıktım], sonunda kabul etti. | Я его и так и эдак уламывала, наконец согласился.
+G Şartlar ne ___ olsun, imzalamayacağım. | olursa | oluyor | olduysa | Ne olursa olsun: «что бы ни было, какими бы ни были».
+G Zararı karşılamaları ___ davadan vazgeçeriz. | hâlinde | yüzünden | hakkında | -maları hâlinde: деловое «в случае если они возместят».
+G Fiyatı düşürmek ___ üstüne bir de nakliye istediler. | şöyle dursun | uğruna | üzere | Şöyle dursun: «какое там снизить, ещё и доставку потребовали».
+P Bunu üstlerime bir danışayım. | Şimdi söz vermek istemiyor | Teklifi kabul etti | Teklifi anlamadı | Вежливая отсрочка: ни да, ни нет.
+S Zam konuşması | Разговор о прибавке
+A Üç yıldır aynı ücretle çalışıyorum, iş yüküm ise ikiye katlandı. | Я три года работаю за ту же оплату, а нагрузка удвоилась.
+B Haklısınız da bu sene bütçe malum. | Вы правы, но бюджет в этом году сами знаете.
+A Bütçeyi anlıyorum. Yine de emeğimin karşılığını bekliyorum. | Про бюджет понимаю. И всё же жду, что мой труд оценят.
+B Maaşa dokunamam ama yol ve yemek ücretini artırabiliriz. | Зарплату тронуть не могу, но можем поднять проезд и питание.
+A Bunu yazılı olarak alabilirsem olur. | Если получу это письменно, согласна.
+B Anlaştık. Yıl ortasında maaşı da masaya yatırırız. | Договорились. В середине года обсудим и зарплату.
+Q Patron neyi artırmayı önerdi? | Yol ve yemek ücretini | Maaşı | İzin günlerini
+Q Kadın hangi şartı koştu? | Yazılı olmasını | Hemen ödenmesini | İş yükünün azalmasını
+
+# Resmî yazı dili | Язык официальных бумаг
+W arz etmek | почтительно доводить до сведения (вышестоящему) | Gereğinin yapılmasını saygılarımla [arz ederim]. | С уважением прошу принять надлежащие меры.
+W tebliğ etmek | официально вручить, уведомить | Karar taraflara [tebliğ edildi]. | Решение официально вручено сторонам.
+W ibraz etmek | предъявить (документ) | Girişte kimliğinizi [ibraz etmeniz] gerekmektedir. | На входе необходимо предъявить удостоверение.
+W muaf | освобождённый (от налога, обязанности) | Emekliler bu vergiden [muaftır]. | Пенсионеры освобождены от этого налога.
+W mağduriyet | ущерб, положение пострадавшего | Yaşadığım [mağduriyetin] giderilmesini talep ediyorum. | Требую устранить причинённый мне ущерб.
+W feragat etmek | отказаться (от права) | Mirastaki hakkından [feragat etti]. | Он отказался от своей доли в наследстве.
+D sümen altı etmek | спрятать под бювар | положить под сукно, замять дело | Şikâyetimi [sümen altı etmişler]. | Мою жалобу положили под сукно.
+G Başvurunuz ___ olup sonuç tarafınıza bildirilecektir. | değerlendirilmekte | değerlendirmekte | değerlendirilmesi | -makta olup: официальное «находится на рассмотрении, и». Нужен пассив -ıl-.
+G Söz konusu borcun ödenmemesi ___ yasal işlem başlatılacaktır. | durumunda | sayesinde | boyunca | Durumunda: «в случае». Sayesinde говорят только о хорошем: «благодаря».
+G İlgili yönetmelik ___ itiraz hakkınız bulunmaktadır. | uyarınca | rağmen | dolayı | Uyarınca: «в соответствии с» (законом, правилом).
+P Gereğini bilgilerinize arz ederim. | Üst makamdan işlem bekliyorum | Size emir veriyorum | Sadece teşekkür ediyorum | Снизу вверх пишут arz ederim, сверху вниз rica ederim. Перепутать считается неловкостью.
+S Dilekçe yazarken | Пишем заявление
+A Dilekçenin sonuna 'rica ederim' yazmışsın, olmaz. | Ты в конце заявления написала «rica ederim», так нельзя.
+B Neden? Kibar bir ifade değil mi? | Почему? Разве это не вежливо?
+A Günlük dilde kibar. Resmî yazıda üst makam alta öyle yazar. | В быту вежливо. А в официальных бумагах так пишет начальство подчинённым.
+B Yani kaymakama emir vermiş oluyorum! | То есть выходит, я приказываю каймакаму!
+A Aynen. 'Arz ederim' yap, altına da tarih ve imza at. | Именно. Исправь на «arz ederim», внизу дата и подпись.
+B İyi ki sana göstermişim, rezil olacaktım. | Хорошо, что тебе показала, опозорилась бы.
+Q Hata neydi? | Üst makama 'rica ederim' yazmak | Tarihi unutmak | İmza atmamak
+Q Dilekçe kime yazılıyor? | Kaymakama | Müdüre | Avukata
+
+# Dedikodu sanatı | Искусство сплетни
+W çekiştirmek | перемывать косточки; дёргать | Bütün gün komşuları [çekiştirdiler]. | Они весь день перемывали косточки соседям.
+W ağzından kaçırmak | проболтаться | Sürprizi yanlışlıkla [ağzından kaçırdı]. | Она случайно проболталась о сюрпризе.
+W abartmak | преувеличивать | Olayı biraz [abartıyorsun] bence. | По-моему, ты немного преувеличиваешь.
+W aslı astarı olmamak | не иметь под собой оснований | Bu söylentinin [aslı astarı yok]. | Этот слух ни на чём не основан.
+W burnunu sokmak | совать нос | Her işe [burnunu sokar]. | Она во всё суёт нос.
+W sır tutmak | хранить тайну | Ona güvenme, [sır tutamaz]. | Не доверяй ей, она не умеет хранить тайны.
+D yerin kulağı var | у земли есть ухо | и у стен есть уши | Yavaş konuş, [yerin kulağı var]. | Говори тише, и у стен есть уши.
+G Söylediklerine bakılırsa işten ___. | çıkarılmış | çıkarmış | çıkartmış | Его уволили: пассив -ıl-. Çıkarmış значило бы, что уволил он сам.
+G Bunu duyunca küplere ___ sanmıştım, güldü geçti. | binecek | binen | bineli | Küplere binmek «взбеситься». Binecek sanmıştım: «думала, что взбесится».
+G Sana da bir şey anlatmaya ___. | gelmiyor | varmıyor | kalmıyor | -maya gelmemek: «тебе вообще ничего нельзя рассказать».
+P Benden duymuş olma ama... | Birazdan dedikodu yapacak | Duymadığını söylüyor | Özür diliyor | Классическое начало сплетни: «я тебе этого не говорила, но».
+S Apartman boşluğunda | На лестничной клетке
+A Benden duymuş olma ama üçüncü kat satılıyormuş. | Я тебе этого не говорила, но третий этаж, говорят, продают.
+B Hadi canım! Daha geçen sene baştan aşağı yaptırdılar. | Да брось! Они же только в прошлом году всё переделали.
+A Kavgalılarmış. Kadın anahtarı kapıcıya bırakıp gitmiş. | Говорят, в ссоре. Она оставила ключ консьержу и уехала.
+B Kim söylüyor bunları? | Кто это рассказывает?
+A Kapıcının karısı. O söylüyorsa doğrudur. | Жена консьержа. Если она говорит, значит правда.
+B Geçen ay beni de taşınıyor ilan etmişti, hâlâ buradayım! | В прошлом месяце она и меня объявила съезжающей, а я всё ещё тут!
+Q Haberin kaynağı kim? | Kapıcının karısı | Üçüncü kattaki kadın | Emlakçı
+Q Dinleyen neden inanmıyor? | Kaynak daha önce de yanılmış | Evi kendisi alacak | Kadını bugün görmüş
+
+# Söz sanatı: tartışma | Спорить красиво
+W çelişmek | противоречить | Dediklerin birbiriyle [çelişiyor]. | Твои слова противоречат друг другу.
+W ön yargı | предубеждение | [Ön yargılarından] kurtulması zaman aldı. | Ему понадобилось время, чтобы избавиться от предубеждений.
+W üstelemek | настаивать, давить | İstemiyorsa fazla [üsteleme]. | Если не хочет, не дави слишком.
+W göz ardı etmek | игнорировать, упускать из виду | En önemli noktayı [göz ardı ediyorsunuz]. | Вы упускаете самое важное.
+W ister istemez | волей-неволей | Böyle konuşunca insan [ister istemez] kırılıyor. | Когда так говорят, поневоле обижаешься.
+W hak vermek | признать правоту | Önce kızdım, sonra ona [hak verdim]. | Сначала я злилась, потом признала его правоту.
+D pireyi deve yapmak | сделать из блохи верблюда | делать из мухи слона | Ufacık bir mesele, [pireyi deve yapma]. | Дело пустяковое, не делай из мухи слона.
+G Haklı olabilirsin, ___ üslubun hiç hoş değil. | ne var ki | nitekim | dolayısıyla | Ne var ki: «однако». Nitekim «и действительно», dolayısıyla «следовательно».
+G Bağırmakla bir yere ___. | varılmaz | varılır | varmadı mı | -makla bir yere varılmaz: «криком ничего не добьёшься».
+G Seni kırmak ___ bir niyetim yoktu. | gibi | için | üzere | -mak gibi bir niyet: «намерения тебя обидеть у меня не было».
+P Orası öyle de... | Kısmen katılıyor, itiraz gelecek | Tamamen katılıyor | Konuyu kapatıyor | «Так-то оно так, но»: сейчас будет возражение.
+S Kim haklı | Кто прав
+A Sen hiç dinlemeden cevap veriyorsun, farkında mısın? | Ты отвечаешь, вообще не слушая, ты это замечаешь?
+B Dinliyorum da aynı şeyi üçüncü kez anlatıyorsun. | Слушаю, просто ты рассказываешь одно и то же в третий раз.
+A Çünkü iki kere geçiştirdin! | Потому что ты два раза отмахнулся!
+B Peki, tamam. Telefonu bıraktım, buradayım. | Ладно, хорошо. Телефон отложил, я тут.
+A Derdim bulaşık değil. Yorulduğumu görmeni istiyorum. | Дело не в посуде. Я хочу, чтобы ты видел, как я устала.
+B Bunu en başta deseydin ya. Hak veriyorum sana. | Так бы сразу и сказала. Ты права.
+Q Kadının asıl derdi ne? | Yorgunluğunun görülmemesi | Bulaşıklar | Telefonun sesi
+Q Adam sonunda ne yaptı? | Hak verdi | Odadan çıktı | Konuyu değiştirdi
+
+# Para ve piyasa | Деньги и рынок
+W enflasyona yenik düşmek | съедаться инфляцией | Birikimlerimiz [enflasyona yenik düştü]. | Наши сбережения съела инфляция.
+W vade | срок (вклада, кредита) | [Vadesi] dolmadan parayı çekersen faiz yanar. | Снимешь деньги до срока, проценты сгорят.
+W peşinat | первоначальный взнос | Ev için yüzde otuz [peşinat] istiyorlar. | За квартиру просят тридцать процентов первого взноса.
+W kefil olmak | поручиться | Kardeşim bile olsa kimseye [kefil olmam]. | Даже за брата, ни за кого не поручусь.
+W israf etmek | растрачивать впустую | Gençliğini boş işlerle [israf etti]. | Он растратил молодость на пустые дела.
+W kıt kanaat | еле-еле, впритык (о жизни на малые деньги) | Tek maaşla [kıt kanaat] geçiniyorlar. | Они еле сводят концы с концами на одну зарплату.
+D astarı yüzünden pahalı | подкладка дороже верха | овчинка выделки не стоит | Tamir ettirme, [astarı yüzünden pahalıya] gelir. | Не чини, выйдет дороже новой.
+G Fiyatlar arttıkça ___. | artıyor | arttı mı | artsın | -dıkça + тот же глагол: «растут и растут».
+G Kredi çekmektense kirada ___ daha iyi. | oturmam | oturduğum | oturacak | -mektense: «чем брать кредит, лучше уж». Дальше имя действия: oturmam daha iyi.
+G Dolar düşse ___ fiyatlar inmiyor. | bile | dahi mi | diye | -se bile: «даже если». Dahi тоже «даже», но вопрос mı тут не нужен.
+P Elim biraz dar bu ara. | Parası az | Eli ağrıyor | İşi çok | Eli dar: «с деньгами туго». Противоположное eli bol.
+S Ev mi altın mı | Квартира или золото
+A Biriktirdiğimiz parayı ne yapalım, eriyip gidiyor. | Что делать с накоплениями, они же тают.
+B Altın alalım desem, zirvede diyorlar. | Сказать «купим золото», так говорят, оно на пике.
+A Geçen sene de öyle demişlerdi, pişman olduk. | В прошлом году тоже так говорили, и мы пожалели.
+B Bir kısmını altına, kalanını vadeliye koysak? | А если часть в золото, остальное на срочный вклад?
+A Bütün yumurtaları aynı sepete koymayalım diyorsun. | То есть не класть все яйца в одну корзину.
+B Aynen öyle. En azından gece rahat uyuruz. | Вот именно. Хоть спать будем спокойно.
+Q Geçen sene neden pişman olmuşlar? | Altın almadıkları için | Ev aldıkları için | Borç verdikleri için
+Q Sonunda ne düşünüyorlar? | Parayı bölmeyi | Hepsini altına yatırmayı | Ev almayı
+
+# Sağlık: derdini anlatmak | Объяснить врачу точно
+W sızlamak | ныть, саднить | Hava değişince dizlerim [sızlıyor]. | На перемену погоды у меня ноют колени.
+W uyuşmak | неметь | Sabahları parmaklarım [uyuşuyor]. | По утрам у меня немеют пальцы.
+W nüksetmek | дать рецидив, вернуться (о болезни) | Alerjim her bahar [nüksediyor]. | Моя аллергия возвращается каждую весну.
+W halsizlik | слабость, упадок сил | Bir haftadır üstümde bir [halsizlik] var. | Уже неделю у меня какая-то слабость.
+W teşhis koymak | поставить диагноз | Üç doktor gezdim, kimse [teşhis koyamadı]. | Я обошла трёх врачей, никто не смог поставить диагноз.
+W yan etki | побочное действие | İlacın [yan etkilerini] prospektüsten okudum. | О побочных действиях лекарства я прочла в инструкции.
+D iğne ipliğe dönmek | превратиться в иголку с ниткой | сильно исхудать, остались кожа да кости | Hastalıktan sonra [iğne ipliğe dönmüş]. | После болезни от него остались кожа да кости.
+G Ağrı, merdiven ___ daha da artıyor. | çıkarken | çıkalı | çıkmadan | -ken: боль усиливается в процессе подъёма.
+G İlacı aç karnına ___ gerekiyormuş. | içmemem | içmediğim | içmeyince | «Мне, оказывается, нельзя пить натощак»: -me + -me + моё окончание -m.
+G Öksürük geçmek ___, geceleri uyutmuyor. | bilmiyor | istiyor | üzere | -mek bilmiyor: «никак не проходит».
+P İçim geçmiş. | Farkında olmadan uyuklamış | Midesi bulanmış | Çok üzülmüş | İçi geçmek: «задремать». К животу и грусти отношения не имеет.
+S Muayenede | На осмотре
+B Ağrı nasıl bir ağrı? Batma mı, sızı mı? | Какая именно боль? Колет или ноет?
+A Zonkluyor. Özellikle öne eğildiğimde başım çatlayacak gibi. | Пульсирует. Особенно когда наклоняюсь, голова будто лопнет.
+B Ne zamandır var, ateşiniz oldu mu? | Давно это, температура была?
+A Nezlemden beri, on gündür. Ateşim çıkmadı. | С тех пор как был насморк, десять дней. Температуры не было.
+B Sinüzite benziyor. Yine de bir film çektirelim. | Похоже на гайморит. Но всё-таки сделаем снимок.
+A Ağrı kesici midemi yakıyor, başka bir şey yazar mısınız? | От обезболивающего у меня жжёт желудок, выпишете что-то другое?
+Q Ağrı ne zaman şiddetleniyor? | Öne eğilince | Yatınca | Yemekten sonra
+Q Kadın neden başka ilaç istiyor? | Midesini yaktığı için | Uykusunu getirdiği için | Pahalı olduğu için
+
+# Karakter tahlili | Разбор характера
+W kibirli | высокомерный | [Kibirli] değil, sadece mesafeli. | Она не высокомерная, просто держит дистанцию.
+W ketum | скрытный, умеющий молчать | Bu konuda çok [ketum], ağzından laf alamazsın. | В этом он очень скрытный, слова не вытянешь.
+W pişkin | беспардонный, которому всё нипочём | Yakalandı ama hâlâ [pişkin] pişkin gülüyor. | Его поймали, а он всё нагло ухмыляется.
+W vefalı | верный, помнящий добро | Zor günde belli olur [vefalı] dost. | Верный друг познаётся в беде.
+W evhamlı | мнительный | Annem çok [evhamlıdır], geç kalırsam haber veririm. | Мама очень мнительная, если опаздываю, предупреждаю.
+W üşengeç | ленивый (лень встать и сделать) | O kadar [üşengeç] ki kumandayı bana istetiyor. | Она такая ленивая, что за пультом посылает меня.
+D burnundan kıl aldırmamak | не давать вырвать волосок из носа | заносчивый, не терпит замечаний | Yeni şef [burnundan kıl aldırmıyor]. | Новый шеф никаких замечаний не терпит.
+G Ne kokar ne ___, öyle bir adam. | bulaşır | kokmaz | bulaşmaz | Ne... ne уже содержит отрицание, глагол в утвердительной форме. О человеке, от которого ни вреда, ни пользы.
+G O kadar saf ki her söylenene ___. | inanıveriyor | inanakalıyor | inanadursun | -ıverir: «сразу, легко берёт и верит».
+G Suratı asık ___ bakma, altın gibi kalbi var. | olduğuna | olduğunu | olduğundan | Bakma требует дательного: «не смотри на то, что».
+P Dili sivri ama kendisi iyidir. | Sert konuşur, kötü niyetli değildir | Çok konuşur | Yalan söyler | Dili sivri: острый на язык.
+S Yeni iş arkadaşı | Новая коллега
+A Yeni gelen kızı nasıl buldun? | Как тебе новенькая?
+B İlk gün burnu havada sandım, meğer utangaçmış. | В первый день решила, что нос задирает, а она, оказывается, стеснительная.
+A Ben de öyle düşündüm. Selam bile vermemişti. | Я тоже так подумала. Она даже не поздоровалась.
+B Gözleri bozukmuş, lensini takmamış o gün. Kimseyi seçememiş. | У неё плохое зрение, в тот день без линз была. Никого не разглядела.
+A Eyvah! Ben de arkasından söylemediğimi bırakmadım. | Ой! А я за её спиной чего только не наговорила.
+B Duymadı merak etme. Bir kahve ısmarla, ödeşirsiniz. | Не слышала, не волнуйся. Угости кофе, и квиты.
+Q Kız neden selam vermemiş? | İnsanları seçememiş | Kibirli olduğu için | Acelesi varmış
+Q 'Söylemediğimi bırakmadım' ne demek? | Çok kötü konuştum | Hiçbir şey söylemedim | Selam söyledim
+
+# Haber dili | Язык новостей
+W gözaltına almak | задержать (о полиции) | Olayla ilgili beş kişi [gözaltına alındı]. | По делу задержаны пять человек.
+W seferber olmak | мобилизоваться, броситься на помощь | Kayıp çocuk için bütün köy [seferber oldu]. | На поиски ребёнка поднялась вся деревня.
+W can kaybı | человеческие жертвы | Kazada [can kaybı] yaşanmadı. | В аварии обошлось без жертв.
+W yalanlamak | опровергать | Bakanlık iddiaları [yalanladı]. | Министерство опровергло утверждения.
+W mercek altına almak | взять под лупу, тщательно изучить | Müfettişler hesapları [mercek altına aldı]. | Инспекторы тщательно изучают счета.
+W sekteye uğramak | сбиться, быть прерванным | Kar yüzünden ulaşım [sekteye uğradı]. | Из-за снега нарушилось транспортное сообщение.
+D ateşe körükle gitmek | идти к огню с мехами | подливать масла в огонь | Sakinleştireceğine [ateşe körükle gidiyor]. | Вместо того чтобы успокоить, подливает масла в огонь.
+G Yangının kontrol altına ___ öğrenildi. | alındığı | alındığını | aldığı | При пассиве öğrenildi это подлежащее, без -ı: «стало известно, что пожар взят под контроль».
+G Yolun yarın trafiğe ___ bekleniyor. | açılması | açılmasını | açması | Bekleniyor тоже пассив: «ожидается открытие». Açılması без -nı.
+G Zanlı, suçlamaları kabul ___. | etmedi | edilmedi | ettirmedi | Сам не признал: обычный глагол, не пассив.
+P Yetkililer açıklama yapmaktan kaçındı. | Konuşmak istemediler | Her şeyi açıkladılar | Kaçıp gittiler | Kaçınmak: «уклоняться, воздерживаться». Не путать с kaçmak.
+S Son dakika | Экстренные новости
+B Kentte etkili olan sağanak, hayatı olumsuz etkiledi. | Обрушившийся на город ливень осложнил жизнь.
+B Alt geçitleri su bastı, çok sayıda araç mahsur kaldı. | Подземные переезды затопило, много машин застряло.
+A Bizim alt geçit de mi? Oğlan oradan dönecekti! | И наш тоже? Сын должен был там возвращаться!
+B Yetkililer, zorunlu olmadıkça dışarı çıkılmaması uyarısında bulundu. | Власти предупредили: без необходимости не выходить.
+A Bir arayayım şunu. Telefonu da kapalı çıkarsa çıldırırım. | Позвоню-ка ему. Если ещё и телефон выключен, с ума сойду.
+B Ekiplerin çalışmaları sürüyor. | Работы продолжаются.
+Q Araçlara ne oldu? | Su yüzünden mahsur kaldılar | Çarpıştılar | Çekildiler
+Q Yetkililer ne dedi? | Gerekmedikçe çıkmayın | Evleri boşaltın | Alt geçitleri kullanın
+
+# Gönül işleri | Дела сердечные
+W gönlünü almak | загладить обиду, задобрить | Kırdım onu, bir şekilde [gönlünü almalıyım]. | Я её обидела, надо как-то загладить.
+W içine atmak | держать в себе | Her şeyi [içine atıyor], sonra hastalanıyor. | Всё держит в себе, а потом болеет.
+W soğumak | охладеть; остыть | O günden sonra ondan [soğudum]. | После того дня я к нему охладела.
+W hevesi kaçmak | потерять охоту, желание | Herkes eleştirince [hevesim kaçtı]. | Все стали критиковать, и у меня пропало желание.
+W kıyamamak | не мочь поступить жёстко, жалеть | Uyandırmaya [kıyamadım], öyle tatlı uyuyordu. | Рука не поднялась будить, так сладко спал.
+W gönül koymak | затаить обиду (на близкого) | Davet etmedin diye sana [gönül koymuş]. | Она обиделась на тебя, что не пригласила.
+D ağzını bıçak açmamak | нож не откроет ему рта | молчать от горя, слова не добиться | Haberi aldığından beri [ağzını bıçak açmıyor]. | С тех пор как узнал новость, молчит как убитый.
+G Ağlayacak ___ oldum ama tuttum kendimi. | gibi | üzere | için | -acak gibi olmak: «чуть было не».
+G Yüzüme bile ___ çekip gitti. | bakmadan | bakınca | bakarak | -madan: «даже не взглянув».
+G Seni üzdüysem özür dilerim, ___ istemezdim. | böyle olsun | böyle olmuş | böyle olacak | «Я не хотела, чтобы так вышло»: -sun + istemek.
+P Gönül isterdi ki gelebileyim. | Gelemeyecek, üzgün | Gelecek, mutlu | Gelmek istemiyor, kızgın | Gönül isterdi ki: «хотелось бы, но увы».
+S Barışma | Примирение
+A Ablan aradı mı? | Сестра звонила?
+B Aramaz. Gönül koymuş, bilirsin onu. | Не позвонит. Обиделась, ты же её знаешь.
+A Haksız da sayılmaz. Nişanı ondan sonra öğrendi herkes, o en son. | Её можно понять. О помолвке все узнали, а она последней.
+B Söyleyecektim, araya işler girdi. Kasıtlı değildi. | Я собиралась сказать, да дела закрутили. Не нарочно.
+A Ona bunu böyle anlatma. Git, kapısını çal, sarıl. | Не объясняй ей так. Иди, постучись, обними.
+B Yüzüm yok ki gitmeye. | Да мне стыдно идти.
+Q Abla neden kırgın? | Nişanı en son o öğrenmiş | Nişana gitmemiş | Telefonu açılmamış
+Q 'Yüzüm yok' ne demek? | Utanıyorum | Zamanım yok | Hastayım
